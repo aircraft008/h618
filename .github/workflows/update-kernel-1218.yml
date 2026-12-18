@@ -1,4 +1,4 @@
-name: Build H618 Kernel Deb
+name: Build H618 Kernel Deb 1218
 
 on:
   workflow_dispatch:
